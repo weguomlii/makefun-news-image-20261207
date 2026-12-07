@@ -8,14 +8,14 @@ convention as the 4 and 6 December entries).
 
 ## Lead stories
 
-1. **Eisenkot forms a government; Netanyahu's rule at stake** —
+1. **Eisenkot says his coalition is formed** —
    Israeli opposition leader Gadi Eisenkot said on Sunday that he has
    formed a new government for parliament's approval. A Knesset
    confidence vote is due within a week and could end Benjamin
    Netanyahu's 19-year rule.
    Source: Associated Press, 6 Dec 2026.
 
-2. **F-16 downed by friendly fire, US military says** — The US
+2. **US says its own fire downed the F-16** — The US
    military said the F-16 that went down near the Strait of Hormuz
    crashed after "incorrect targeting" by another US aircraft. The
    pilot ejected and was pulled from the sea by an uncrewed drone
@@ -24,20 +24,20 @@ convention as the 4 and 6 December entries).
 
 ## Second row
 
-3. **Schumer will not run in 2028** — Senate Democratic leader
+3. **Schumer bows out of the 2028 race** — Senate Democratic leader
    Chuck Schumer said on Sunday that he will not seek reelection in
    2028, ending a career that has shaped his party and New York
    politics for decades.
    Source: Associated Press, 6 Dec 2026.
 
-4. **Houthi drone hits Riyadh's Faisaliah Tower** — A Houthi drone
+4. **Houthi drone strikes a Riyadh tower** — A Houthi drone
    struck the landmark Faisaliah Tower in the Saudi capital on
    Sunday, causing minor damage and no reported injuries, Saudi
    officials said. It is the fifth tower strike in Riyadh since
    November.
    Source: Associated Press, 6 Dec 2026.
 
-5. **Tornado injures at least 25 in Arkansas** — A tornado tore
+5. **Twister leaves at least 25 hurt in Arkansas** — A tornado tore
    through Siloam Springs, Arkansas, early on Sunday, damaging
    buildings and injuring more than two dozen people, as a dangerous
    storm system pushed across the South.
@@ -45,13 +45,13 @@ convention as the 4 and 6 December entries).
 
 ## Third row
 
-6. **Barrow wins a third term in Gambia** — President Adama Barrow
+6. **Barrow secures a third term in Gambia** — President Adama Barrow
    secured a third term in the Gambia's presidential election,
    defeating the main opposition candidate Ousainou Darboe. Gambians
    voted on Saturday by dropping glass marbles into drums.
    Source: Associated Press, 6 Dec 2026.
 
-7. **Gunmen kill at least 72 in Nigeria** — Gunmen killed at least
+7. **At least 72 killed by gunmen in Nigeria** — Gunmen killed at least
    72 people in simultaneous attacks on civilians in seven villages
    of Plateau state in north-central Nigeria, from Thursday through
    Saturday. Amnesty International Nigeria put the toll at 72; a
@@ -60,7 +60,7 @@ convention as the 4 and 6 December entries).
    Source: Associated Press / Amnesty International Nigeria,
    6 Dec 2026.
 
-8. **China samples an asteroid** — China's Tianwen-2 spacecraft
+8. **China takes samples from an asteroid** — China's Tianwen-2 spacecraft
    collected its first samples from the near-Earth asteroid
    Kamo'oalewa on 5 December, the China National Space Administration
    said, making China the third nation to sample an asteroid, after
@@ -69,7 +69,7 @@ convention as the 4 and 6 December entries).
    Source: China National Space Administration / SpaceNews,
    5–6 Dec 2026.
 
-9. **Nvidia delays its quarterly report** — Nvidia told the US
+9. **Nvidia puts off its quarterly report** — Nvidia told the US
    Securities and Exchange Commission on 4 December that it could
    not file its quarterly report on time, after finding "material
    weaknesses" in its financial controls. It said its own and its
